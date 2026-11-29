@@ -3,7 +3,7 @@ name: OpenAI API
 url: https://developers.openai.com/api/docs
 docs: https://developers.openai.com/api/docs
 repo: https://github.com/openai/openai-python
-stars: 32268
+stars: 32281
 domain: ai
 category: model-platform
 description: OpenAI 의 GPT 계열 모델을 호출하는 상용 API. Responses API 를 중심으로 도구 호출, 임베딩, 배치, 실시간 음성을 제공한다.
@@ -12,7 +12,7 @@ tags: [llm-api, gpt, responses-api, sdk]
 languages: [python, typescript, csharp, java, go, ruby]
 koreanDocs: false
 addedAt: 2026-11-18
-verifiedAt: 2026-11-18
+verifiedAt: 2026-11-30
 ---
 
 ## 개요

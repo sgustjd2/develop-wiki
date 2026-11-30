@@ -46,3 +46,9 @@
 | microsoft/CogACT2-LIBERO | models/분류 미정 | https://huggingface.co/microsoft/CogACT2-LIBERO · 2026-11-26 · license=? · params=? · ♥0 ↓26 (Hermes 후보, 검증 전) | 2026-11-30 |
 | microsoft/CogACT2-RoboTwin-CleanRandom | models/분류 미정 | https://huggingface.co/microsoft/CogACT2-RoboTwin-CleanRandom · 2026-11-26 · license=? · params=? · ♥0 ↓11 (Hermes 후보, 검증 전) | 2026-11-30 |
 | microsoft/CogACT2-RoboTwin-Clean | models/분류 미정 | https://huggingface.co/microsoft/CogACT2-RoboTwin-Clean · 2026-11-26 · license=? · params=? · ♥0 ↓10 (Hermes 후보, 검증 전) | 2026-11-30 |
+| ibm-granite/granite-docling-v2-2b | models/text-llm 또는 vlm | https://huggingface.co/ibm-granite/granite-docling-v2-2b · 2026-11-23 · license=apache-2.0 · params=2.7B · ♥51 ↓4 (Hermes 후보, 검증 전) | 2026-12-01 |
+| mistralai/Mistral-Multimodal-Embed-1B | models/embedding | https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B · 2026-11-18 · license=apache-2.0 · params=1.2B · ♥43 ↓28 (Hermes 후보, 검증 전) | 2026-12-01 |
+| BAAI/Innata-0-WAM-RoboCasa365-OriginalCmd | models/vla (로보틱스 정책 모델; modalities.output 에 action) | https://huggingface.co/BAAI/Innata-0-WAM-RoboCasa365-OriginalCmd · 2026-11-30 · license=? · params=16.2B · ♥2 ↓3 (Hermes 후보, 검증 전) | 2026-12-01 |
+| nvidia/CodonFM-Encodon-5B-CDWT-v1 | models/분류 미정 | https://huggingface.co/nvidia/CodonFM-Encodon-5B-CDWT-v1 · 2026-11-25 · license=other · params=? · ♥1 ↓0 (Hermes 후보, 검증 전) | 2026-12-01 |
+| nvidia/CodonFM-Encodon-5B-v1 | models/분류 미정 | https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1 · 2026-11-24 · license=other · params=? · ♥1 ↓0 (Hermes 후보, 검증 전) | 2026-12-01 |
+| https://github.com/21stware/bowel | resources/Go | ★1032 · license=NOASSERTION · Native mihomo (Clash Meta) client for macOS, Windows, Linux & Android: GPU-rendered Go UI, no Electr (Hermes 후보, 검증 전) | 2026-12-01 |

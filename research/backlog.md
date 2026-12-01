@@ -52,3 +52,11 @@
 | nvidia/CodonFM-Encodon-5B-CDWT-v1 | models/분류 미정 | https://huggingface.co/nvidia/CodonFM-Encodon-5B-CDWT-v1 · 2026-11-25 · license=other · params=? · ♥1 ↓0 (Hermes 후보, 검증 전) | 2026-12-01 |
 | nvidia/CodonFM-Encodon-5B-v1 | models/분류 미정 | https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1 · 2026-11-24 · license=other · params=? · ♥1 ↓0 (Hermes 후보, 검증 전) | 2026-12-01 |
 | https://github.com/21stware/bowel | resources/Go | ★1032 · license=NOASSERTION · Native mihomo (Clash Meta) client for macOS, Windows, Linux & Android: GPU-rendered Go UI, no Electr (Hermes 후보, 검증 전) | 2026-12-01 |
+| baidu/Unlimited-SVG | models/text-llm 또는 vlm | https://huggingface.co/baidu/Unlimited-SVG · 2026-11-25 · license=mit · params=3.3B · ♥645 ↓206 (Hermes 후보, 검증 전) | 2026-12-02 |
+| allenai/DR-Tulu2-4B | models/language(text/code/reasoning) | https://huggingface.co/allenai/DR-Tulu2-4B · 2026-11-30 · license=apache-2.0 · params=4.5B · ♥4 ↓0 (Hermes 후보, 검증 전) | 2026-12-02 |
+| microsoft/CogACT2-RoboDojo | models/분류 미정 | https://huggingface.co/microsoft/CogACT2-RoboDojo · 2026-11-26 · license=? · params=? · ♥0 ↓54 (Hermes 후보, 검증 전) | 2026-12-02 |
+| microsoft/vermeer-L-esm6B-multiscale | models/분류 미정 | https://huggingface.co/microsoft/vermeer-L-esm6B-multiscale · 2026-11-30 · license=? · params=? · ♥0 ↓0 (Hermes 후보, 검증 전) | 2026-12-02 |
+| microsoft/vermeer-L-CA | models/분류 미정 | https://huggingface.co/microsoft/vermeer-L-CA · 2026-11-30 · license=? · params=? · ♥0 ↓0 (Hermes 후보, 검증 전) | 2026-12-02 |
+| https://github.com/erkamyaman/unslop-anything | resources/JavaScript | ★1724 · license=MIT · Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-lookin (Hermes 후보, 검증 전) | 2026-12-02 |
+| https://github.com/Delta-0126/unity-game-modding-framework | resources/C# | ★1374 · license=MIT · Free open-source Unity game mod loader and plugin framework for Mono, IL2CPP, XNA and .NET games on  (Hermes 후보, 검증 전) | 2026-12-02 |
+| https://github.com/jadepixel6865/unreal-engine-vr-mod | resources/C++ | ★1355 · license=MIT · Universal Unreal Engine VR mod for Windows PC gaming with OpenXR, OpenVR, 6DOF tracking and stereosc (Hermes 후보, 검증 전) | 2026-12-02 |

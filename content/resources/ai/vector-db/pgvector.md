@@ -3,7 +3,7 @@ name: pgvector
 url: https://github.com/pgvector/pgvector
 docs: https://github.com/pgvector/pgvector/blob/master/README.md
 repo: https://github.com/pgvector/pgvector
-stars: 23877
+stars: 23890
 domain: ai
 category: vector-db
 description: PostgreSQL 에 vector 자료형과 HNSW·IVFFlat 인덱스를 추가하는 확장. 기존 Postgres 안에서 벡터 검색을 SQL 로 할 때 쓴다.
@@ -12,7 +12,7 @@ tags: [postgresql, extension, hnsw, sql]
 languages: [sql]
 koreanDocs: false
 addedAt: 2026-11-18
-verifiedAt: 2026-11-18
+verifiedAt: 2026-12-02
 ---
 
 ## 개요

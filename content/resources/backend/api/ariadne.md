@@ -12,7 +12,7 @@ tags: [graphql, python, schema-first, asgi, wsgi, federation]
 languages: [python]
 koreanDocs: false
 addedAt: 2026-11-19
-verifiedAt: 2026-11-18
+verifiedAt: 2026-12-03
 ---
 
 ## 개요

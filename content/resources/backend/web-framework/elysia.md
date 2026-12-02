@@ -2,7 +2,7 @@
 name: Elysia
 url: https://elysiajs.com
 repo: https://github.com/elysiajs/elysia
-stars: 19447
+stars: 19463
 docs: https://elysiajs.com/at-glance
 domain: backend
 category: web-framework

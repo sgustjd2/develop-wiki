@@ -12,7 +12,7 @@ tags: [event-driven, api-spec, kafka, mqtt, websocket]
 languages: []
 koreanDocs: false
 addedAt: 2026-11-18
-verifiedAt: 2026-11-18
+verifiedAt: 2026-12-03
 ---
 
 ## 개요

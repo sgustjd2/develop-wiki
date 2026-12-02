@@ -60,3 +60,9 @@
 | https://github.com/erkamyaman/unslop-anything | resources/JavaScript | ★1724 · license=MIT · Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-lookin (Hermes 후보, 검증 전) | 2026-12-02 |
 | https://github.com/Delta-0126/unity-game-modding-framework | resources/C# | ★1374 · license=MIT · Free open-source Unity game mod loader and plugin framework for Mono, IL2CPP, XNA and .NET games on  (Hermes 후보, 검증 전) | 2026-12-02 |
 | https://github.com/jadepixel6865/unreal-engine-vr-mod | resources/C++ | ★1355 · license=MIT · Universal Unreal Engine VR mod for Windows PC gaming with OpenXR, OpenVR, 6DOF tracking and stereosc (Hermes 후보, 검증 전) | 2026-12-02 |
+| allenai/molmoweb2_4B | models/text-llm 또는 vlm | https://huggingface.co/allenai/molmoweb2_4B · 2026-11-30 · license=apache-2.0 · params=4.5B · ♥4 ↓2 (Hermes 후보, 검증 전) | 2026-12-03 |
+| allenai/molmoweb2_9B | models/text-llm 또는 vlm | https://huggingface.co/allenai/molmoweb2_9B · 2026-11-30 · license=apache-2.0 · params=9.4B · ♥4 ↓0 (Hermes 후보, 검증 전) | 2026-12-03 |
+| tencent/Tencent-Yuanbao-Reranker-v1.5-2B | models/reranker | https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-2B · 2026-11-30 · license=other · params=2.4B · ♥2 ↓17 (Hermes 후보, 검증 전) | 2026-12-03 |
+| tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B | models/reranker | https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B · 2026-11-30 · license=other · params=0.4B · ♥2 ↓12 (Hermes 후보, 검증 전) | 2026-12-03 |
+| allenai/molmoweb2_9B_stage2 | models/text-llm 또는 vlm | https://huggingface.co/allenai/molmoweb2_9B_stage2 · 2026-11-30 · license=apache-2.0 · params=9.4B · ♥2 ↓0 (Hermes 후보, 검증 전) | 2026-12-03 |
+| https://github.com/clipy-recorder/clipy | resources/Rust | ★1866 · license=Apache-2.0 · The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI (Hermes 후보, 검증 전) | 2026-12-03 |

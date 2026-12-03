@@ -3,7 +3,7 @@ name: GraphQL.NET
 url: https://graphql-dotnet.github.io
 docs: https://graphql-dotnet.github.io/docs/getting-started/introduction/
 repo: https://github.com/graphql-dotnet/graphql-dotnet
-stars: 5982
+stars: 5983
 domain: backend
 category: api
 description: .NET 용 GraphQL 실행 엔진. 코드 우선·스키마 우선·타입 우선 방식을 모두 지원하며 ASP.NET Core 서버 패키지와 함께 GraphQL API 를 만들 때 쓴다.
@@ -12,7 +12,7 @@ tags: [graphql, dotnet, csharp, aspnet-core, schema-first, code-first]
 languages: [csharp]
 koreanDocs: false
 addedAt: 2026-11-19
-verifiedAt: 2026-11-18
+verifiedAt: 2026-12-04
 ---
 
 ## 개요

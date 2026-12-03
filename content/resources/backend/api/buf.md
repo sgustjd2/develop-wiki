@@ -12,7 +12,7 @@ tags: [protobuf, grpc, schema, lint, codegen]
 languages: []
 koreanDocs: false
 addedAt: 2026-11-18
-verifiedAt: 2026-11-18
+verifiedAt: 2026-12-04
 ---
 
 ## 개요

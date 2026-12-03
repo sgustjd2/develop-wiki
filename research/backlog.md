@@ -66,3 +66,8 @@
 | tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B | models/reranker | https://huggingface.co/tencent/Tencent-Yuanbao-Reranker-v1.5-0.4B · 2026-11-30 · license=other · params=0.4B · ♥2 ↓12 (Hermes 후보, 검증 전) | 2026-12-03 |
 | allenai/molmoweb2_9B_stage2 | models/text-llm 또는 vlm | https://huggingface.co/allenai/molmoweb2_9B_stage2 · 2026-11-30 · license=apache-2.0 · params=9.4B · ♥2 ↓0 (Hermes 후보, 검증 전) | 2026-12-03 |
 | https://github.com/clipy-recorder/clipy | resources/Rust | ★1866 · license=Apache-2.0 · The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI (Hermes 후보, 검증 전) | 2026-12-03 |
+| google/medgemma-2-E4B-it | models/분류 미정 | https://huggingface.co/google/medgemma-2-E4B-it · 2026-12-01 · license=other · params=8.0B · ♥16 ↓10 (Hermes 후보, 검증 전) | 2026-12-04 |
+| google/medgemma-2-26B-A4B-it | models/text-llm 또는 vlm | https://huggingface.co/google/medgemma-2-26B-A4B-it · 2026-12-01 · license=other · params=25.8B · ♥15 ↓1 (Hermes 후보, 검증 전) | 2026-12-04 |
+| nvidia/Alpamayo2-Edge-Robotics | models/vla (로보틱스 정책 모델; modalities.output 에 action) | https://huggingface.co/nvidia/Alpamayo2-Edge-Robotics · 2026-11-30 · license=other · params=2.6B · ♥10 ↓109 (Hermes 후보, 검증 전) | 2026-12-04 |
+| allenai/Molmo3-8B | models/text-llm 또는 vlm | https://huggingface.co/allenai/Molmo3-8B · 2026-12-02 · license=apache-2.0 · params=8.7B · ♥7 ↓4 (Hermes 후보, 검증 전) | 2026-12-04 |
+| nvidia/asenavln-4b | models/text-llm 또는 vlm | https://huggingface.co/nvidia/asenavln-4b · 2026-12-02 · license=other · params=4.4B · ♥0 ↓235 (Hermes 후보, 검증 전) | 2026-12-04 |

@@ -12,7 +12,7 @@ tags: [graphql, python, type-hints, code-first, asgi]
 languages: [python]
 koreanDocs: false
 addedAt: 2026-11-18
-verifiedAt: 2026-11-18
+verifiedAt: 2026-12-05
 ---
 
 ## 개요

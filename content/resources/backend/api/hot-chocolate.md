@@ -12,7 +12,7 @@ tags: [graphql, dotnet, aspnet-core, code-first, dataloader]
 languages: [csharp]
 koreanDocs: false
 addedAt: 2026-11-18
-verifiedAt: 2026-11-18
+verifiedAt: 2026-12-05
 ---
 
 ## 개요

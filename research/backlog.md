@@ -71,3 +71,8 @@
 | nvidia/Alpamayo2-Edge-Robotics | models/vla (로보틱스 정책 모델; modalities.output 에 action) | https://huggingface.co/nvidia/Alpamayo2-Edge-Robotics · 2026-11-30 · license=other · params=2.6B · ♥10 ↓109 (Hermes 후보, 검증 전) | 2026-12-04 |
 | allenai/Molmo3-8B | models/text-llm 또는 vlm | https://huggingface.co/allenai/Molmo3-8B · 2026-12-02 · license=apache-2.0 · params=8.7B · ♥7 ↓4 (Hermes 후보, 검증 전) | 2026-12-04 |
 | nvidia/asenavln-4b | models/text-llm 또는 vlm | https://huggingface.co/nvidia/asenavln-4b · 2026-12-02 · license=other · params=4.4B · ♥0 ↓235 (Hermes 후보, 검증 전) | 2026-12-04 |
+| Qwen/Qwen4-35B-A3B | models/text-llm 또는 vlm | https://huggingface.co/Qwen/Qwen4-35B-A3B · 2026-12-03 · license=apache-2.0 · params=56.8B · ♥3766 ↓12 (Hermes 후보, 검증 전) | 2026-12-05 |
+| microsoft/Sico-GUI-4B | models/text-llm 또는 vlm | https://huggingface.co/microsoft/Sico-GUI-4B · 2026-12-04 · license=mit · params=4.5B · ♥11 ↓0 (Hermes 후보, 검증 전) | 2026-12-05 |
+| microsoft/Sico-GUI-9B | models/text-llm 또는 vlm | https://huggingface.co/microsoft/Sico-GUI-9B · 2026-12-04 · license=mit · params=9.4B · ♥4 ↓0 (Hermes 후보, 검증 전) | 2026-12-05 |
+| microsoft/Sico-GUI-0.8B | models/text-llm 또는 vlm | https://huggingface.co/microsoft/Sico-GUI-0.8B · 2026-12-04 · license=mit · params=0.9B · ♥4 ↓0 (Hermes 후보, 검증 전) | 2026-12-05 |
+| allenai/molmoweb2_9B_stage1 | models/text-llm 또는 vlm | https://huggingface.co/allenai/molmoweb2_9B_stage1 · 2026-11-30 · license=apache-2.0 · params=9.4B · ♥2 ↓64 (Hermes 후보, 검증 전) | 2026-12-05 |

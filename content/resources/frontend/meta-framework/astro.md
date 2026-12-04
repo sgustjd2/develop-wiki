@@ -2,7 +2,7 @@
 name: Astro
 url: https://astro.build
 repo: https://github.com/withastro/astro
-stars: 64458
+stars: 64499
 docs: https://docs.astro.build/en/getting-started/
 domain: frontend
 category: meta-framework

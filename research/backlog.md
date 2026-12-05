@@ -76,3 +76,9 @@
 | microsoft/Sico-GUI-9B | models/text-llm 또는 vlm | https://huggingface.co/microsoft/Sico-GUI-9B · 2026-12-04 · license=mit · params=9.4B · ♥4 ↓0 (Hermes 후보, 검증 전) | 2026-12-05 |
 | microsoft/Sico-GUI-0.8B | models/text-llm 또는 vlm | https://huggingface.co/microsoft/Sico-GUI-0.8B · 2026-12-04 · license=mit · params=0.9B · ♥4 ↓0 (Hermes 후보, 검증 전) | 2026-12-05 |
 | allenai/molmoweb2_9B_stage1 | models/text-llm 또는 vlm | https://huggingface.co/allenai/molmoweb2_9B_stage1 · 2026-11-30 · license=apache-2.0 · params=9.4B · ♥2 ↓64 (Hermes 후보, 검증 전) | 2026-12-05 |
+| microsoft/Sico-GUI-2B | models/text-llm 또는 vlm | https://huggingface.co/microsoft/Sico-GUI-2B · 2026-12-04 · license=mit · params=2.2B · ♥4 ↓171 (Hermes 후보, 검증 전) | 2026-12-06 |
+| allenai/molmoweb2_4B_stage2 | models/text-llm 또는 vlm | https://huggingface.co/allenai/molmoweb2_4B_stage2 · 2026-11-26 · license=apache-2.0 · params=5.2B · ♥2 ↓269 (Hermes 후보, 검증 전) | 2026-12-06 |
+| lerobot/so101_sim_blue_cube_act | models/vla (로보틱스 정책 모델; modalities.output 에 action) | https://huggingface.co/lerobot/so101_sim_blue_cube_act · 2026-12-01 · license=? · params=0.1B · ♥0 ↓166 (Hermes 후보, 검증 전) | 2026-12-06 |
+| allenai/vernier | models/분류 미정 | https://huggingface.co/allenai/vernier · 2026-12-02 · license=other · params=? · ♥2 ↓0 (Hermes 후보, 검증 전) | 2026-12-06 |
+| nvidia/Ising-Decoder-SurfaceCode-Experimental-Ultra | models/분류 미정 | https://huggingface.co/nvidia/Ising-Decoder-SurfaceCode-Experimental-Ultra · 2026-11-21 · license=openmdw-1.1 · params=? · ♥1 ↓4 (Hermes 후보, 검증 전) | 2026-12-06 |
+| https://github.com/JDhruv14/line-art-animation | resources/TypeScript | ★1536 · license=MIT · A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk an (Hermes 후보, 검증 전) | 2026-12-06 |

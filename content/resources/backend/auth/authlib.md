@@ -12,7 +12,7 @@ tags: [oauth2, oidc, python, social-login, authorization-server]
 languages: [python]
 koreanDocs: false
 addedAt: 2026-11-18
-verifiedAt: 2026-11-18
+verifiedAt: 2026-12-06
 ---
 
 ## 개요

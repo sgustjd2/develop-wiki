@@ -2,7 +2,7 @@
 name: Vue
 url: https://vuejs.org
 repo: https://github.com/vuejs/core
-stars: 55291
+stars: 55284
 docs: https://vuejs.org/guide/introduction.html
 domain: frontend
 category: framework

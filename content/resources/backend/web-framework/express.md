@@ -2,7 +2,7 @@
 name: Express
 url: https://expressjs.com
 repo: https://github.com/expressjs/express
-stars: 69840
+stars: 69862
 docs: https://expressjs.com/en/5x/api.html
 domain: backend
 category: web-framework

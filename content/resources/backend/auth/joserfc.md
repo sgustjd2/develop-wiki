@@ -12,7 +12,7 @@ tags: [python, jose, jwt, jws, jwe, jwk, oauth]
 languages: [python]
 koreanDocs: false
 addedAt: 2026-11-19
-verifiedAt: 2026-11-18
+verifiedAt: 2026-12-07
 ---
 
 ## 개요

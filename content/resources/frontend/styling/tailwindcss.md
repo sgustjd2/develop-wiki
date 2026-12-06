@@ -2,7 +2,7 @@
 name: Tailwind CSS
 url: https://tailwindcss.com
 repo: https://github.com/tailwindlabs/tailwindcss
-stars: 99145
+stars: 99163
 docs: https://tailwindcss.com/docs/installation/using-vite
 domain: frontend
 category: styling

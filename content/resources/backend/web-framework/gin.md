@@ -2,7 +2,7 @@
 name: Gin
 url: https://gin-gonic.com
 repo: https://github.com/gin-gonic/gin
-stars: 89730
+stars: 89741
 docs: https://gin-gonic.com/en/docs/
 domain: backend
 category: web-framework

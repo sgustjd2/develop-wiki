@@ -12,7 +12,7 @@ tags: [java, kotlin, spring, oauth2, jwt]
 languages: [java, kotlin]
 koreanDocs: false
 addedAt: 2026-11-18
-verifiedAt: 2026-11-18
+verifiedAt: 2026-12-08
 ---
 
 ## 개요

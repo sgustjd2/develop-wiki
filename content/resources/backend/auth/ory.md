@@ -3,7 +3,7 @@ name: Ory
 url: https://www.ory.com
 docs: https://www.ory.com/docs/
 repo: https://github.com/ory/kratos
-stars: 14030
+stars: 14031
 domain: backend
 category: auth
 description: Go 로 만든 헤드리스 ID 인프라 모음. Kratos(사용자·로그인), Hydra(OAuth2·OIDC 서버), Keto(권한), Oathkeeper(프록시)를 API 로 조합해 쓴다.
@@ -12,7 +12,7 @@ tags: [iam, oauth2, oidc, headless, zanzibar]
 languages: []
 koreanDocs: false
 addedAt: 2026-11-18
-verifiedAt: 2026-11-18
+verifiedAt: 2026-12-08
 ---
 
 ## 개요

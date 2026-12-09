@@ -3,7 +3,7 @@ name: Redis
 url: https://redis.io
 docs: https://redis.io/docs/latest/
 repo: https://github.com/redis/redis
-stars: 78056
+stars: 77981
 domain: backend
 category: database
 description: 메모리 기반 키-값 저장소. 캐시, 세션, 랭킹, 레이트 리밋, 큐에 쓴다. Redis 8 부터 AGPLv3·SSPL·RSALv2 중 택일 라이선스이며, BSD 포크로 Valkey 가 있다.
@@ -12,7 +12,7 @@ tags: [nosql, key-value, cache, in-memory, valkey]
 languages: []
 koreanDocs: false
 addedAt: 2026-11-18
-verifiedAt: 2026-11-18
+verifiedAt: 2026-12-10
 ---
 
 ## 개요

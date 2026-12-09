@@ -2,7 +2,7 @@
 name: Litestar
 url: https://litestar.dev
 repo: https://github.com/litestar-org/litestar
-stars: 8585
+stars: 8592
 docs: https://docs.litestar.dev/latest/
 domain: backend
 category: web-framework

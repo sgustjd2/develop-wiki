@@ -98,3 +98,8 @@
 | tencent/Hy-Embodied-Apexio-1.0-nano-hy05 | models/vla (로보틱스 정책 모델; modalities.output 에 action) | https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-nano-hy05 · 2026-11-27 · license=apache-2.0 · params=4.2B · ♥1 ↓0 (Hermes 후보, 검증 전) | 2026-12-09 |
 | tencent/Hy-Embodied-Apexio-1.0-s-hy05 | models/vla (로보틱스 정책 모델; modalities.output 에 action) | https://huggingface.co/tencent/Hy-Embodied-Apexio-1.0-s-hy05 · 2026-11-27 · license=apache-2.0 · params=5.0B · ♥0 ↓0 (Hermes 후보, 검증 전) | 2026-12-09 |
 | https://github.com/microsoft/FreeHand | resources/Python | ★7816 · license=MIT · An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a contex (Hermes 후보, 검증 전) | 2026-12-09 |
+| allenai/specter3-small | models/embedding | https://huggingface.co/allenai/specter3-small · 2026-12-04 · license=apache-2.0 · params=0.3B · ♥7 ↓130 (Hermes 후보, 검증 전) | 2026-12-10 |
+| allenai/specter3-large | models/embedding | https://huggingface.co/allenai/specter3-large · 2026-12-04 · license=apache-2.0 · params=4.0B · ♥7 ↓107 (Hermes 후보, 검증 전) | 2026-12-10 |
+| allenai/specter3-late | models/embedding | https://huggingface.co/allenai/specter3-late · 2026-12-04 · license=apache-2.0 · params=0.6B · ♥5 ↓53 (Hermes 후보, 검증 전) | 2026-12-10 |
+| allenai/false-negative-filter | models/classifier/guard/reward | https://huggingface.co/allenai/false-negative-filter · 2026-12-05 · license=? · params=0.4B · ♥4 ↓31 (Hermes 후보, 검증 전) | 2026-12-10 |
+| nvidia/EgoHand-v2-EA | models/분류 미정 | https://huggingface.co/nvidia/EgoHand-v2-EA · 2026-12-08 · license=other · params=? · ♥0 ↓0 (Hermes 후보, 검증 전) | 2026-12-10 |

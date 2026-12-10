@@ -103,3 +103,8 @@
 | allenai/specter3-late | models/embedding | https://huggingface.co/allenai/specter3-late · 2026-12-04 · license=apache-2.0 · params=0.6B · ♥5 ↓53 (Hermes 후보, 검증 전) | 2026-12-10 |
 | allenai/false-negative-filter | models/classifier/guard/reward | https://huggingface.co/allenai/false-negative-filter · 2026-12-05 · license=? · params=0.4B · ♥4 ↓31 (Hermes 후보, 검증 전) | 2026-12-10 |
 | nvidia/EgoHand-v2-EA | models/분류 미정 | https://huggingface.co/nvidia/EgoHand-v2-EA · 2026-12-08 · license=other · params=? · ♥0 ↓0 (Hermes 후보, 검증 전) | 2026-12-10 |
+| BAAI/VerdiWM | models/분류 미정 | https://huggingface.co/BAAI/VerdiWM · 2026-12-10 · license=? · params=? · ♥3 ↓0 (Hermes 후보, 검증 전) | 2026-12-11 |
+| kakaocorp/kanana-2-o-1.3b | models/분류 미정 | https://huggingface.co/kakaocorp/kanana-2-o-1.3b · 2026-12-10 · license=other · params=1.5B · ♥2 ↓0 (Hermes 후보, 검증 전) | 2026-12-11 |
+| allenai/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026 | models/분류 미정 | https://huggingface.co/allenai/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026 · 2026-12-06 · license=? · params=9.7B · ♥0 ↓77 (Hermes 후보, 검증 전) | 2026-12-11 |
+| BAAI/HAI | models/분류 미정 | https://huggingface.co/BAAI/HAI · 2026-12-09 · license=? · params=? · ♥1 ↓0 (Hermes 후보, 검증 전) | 2026-12-11 |
+| https://github.com/Misakago/langcore-live2d-studio | resources/TypeScript | ★1481 · license=AGPL-3.0 · Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 priv (Hermes 후보, 검증 전) | 2026-12-11 |

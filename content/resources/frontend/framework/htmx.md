@@ -2,7 +2,7 @@
 name: htmx
 url: https://htmx.org
 repo: https://github.com/bigskysoftware/htmx
-stars: 49674
+stars: 49675
 docs: https://htmx.org/docs/
 domain: frontend
 category: framework

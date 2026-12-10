@@ -3,7 +3,7 @@ name: joserfc
 url: https://jose.authlib.org
 docs: https://jose.authlib.org/en/dev/
 repo: https://github.com/authlib/joserfc
-stars: 186
+stars: 188
 domain: backend
 category: auth
 description: JWS·JWE·JWK·JWT 를 RFC 에 맞춰 구현한 Python JOSE 라이브러리. Authlib 에서 분리된 새 API 로, 토큰 서명·검증·암호화를 직접 다룰 때 쓴다.

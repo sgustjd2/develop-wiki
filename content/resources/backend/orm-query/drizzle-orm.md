@@ -2,7 +2,7 @@
 name: Drizzle ORM
 url: https://orm.drizzle.team
 repo: https://github.com/drizzle-team/drizzle-orm
-stars: 36653
+stars: 36655
 docs: https://orm.drizzle.team/docs/overview
 domain: backend
 category: orm-query

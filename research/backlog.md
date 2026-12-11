@@ -108,3 +108,8 @@
 | allenai/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026 | models/분류 미정 | https://huggingface.co/allenai/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026 · 2026-12-06 · license=? · params=9.7B · ♥0 ↓77 (Hermes 후보, 검증 전) | 2026-12-11 |
 | BAAI/HAI | models/분류 미정 | https://huggingface.co/BAAI/HAI · 2026-12-09 · license=? · params=? · ♥1 ↓0 (Hermes 후보, 검증 전) | 2026-12-11 |
 | https://github.com/Misakago/langcore-live2d-studio | resources/TypeScript | ★1481 · license=AGPL-3.0 · Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 priv (Hermes 후보, 검증 전) | 2026-12-11 |
+| microsoft/moge-3-vitg | models/분류 미정 | https://huggingface.co/microsoft/moge-3-vitg · 2026-12-11 · license=cc-by-nc-sa-4.0 · params=? · ♥7 ↓0 (Hermes 후보, 검증 전) | 2026-12-12 |
+| microsoft/moge-2-vitb-normal | models/분류 미정 | https://huggingface.co/microsoft/moge-2-vitb-normal · 2026-12-11 · license=cc-by-nc-sa-4.0 · params=? · ♥1 ↓0 (Hermes 후보, 검증 전) | 2026-12-12 |
+| microsoft/moge-3-vitl | models/분류 미정 | https://huggingface.co/microsoft/moge-3-vitl · 2026-12-11 · license=cc-by-nc-sa-4.0 · params=? · ♥1 ↓0 (Hermes 후보, 검증 전) | 2026-12-12 |
+| microsoft/moge-2-vits-normal | models/분류 미정 | https://huggingface.co/microsoft/moge-2-vits-normal · 2026-12-11 · license=cc-by-nc-sa-4.0 · params=? · ♥0 ↓0 (Hermes 후보, 검증 전) | 2026-12-12 |
+| microsoft/moge-2-vitl-normal | models/분류 미정 | https://huggingface.co/microsoft/moge-2-vitl-normal · 2026-12-11 · license=cc-by-nc-sa-4.0 · params=? · ♥0 ↓0 (Hermes 후보, 검증 전) | 2026-12-12 |

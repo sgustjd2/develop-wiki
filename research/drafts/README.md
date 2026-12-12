@@ -5,12 +5,16 @@
 
 | 주제 | 상태 | 파일·사유 | 날짜 |
 | --- | --- | --- | --- |
+| Grant Management | 초안 | research/drafts/security/grant-management.md | 2026-12-13 |
+| PG18 가상 생성 열 | 출처 부족(2회) | 근거 검증을 통과한 문단 없음 | 2026-12-13 |
+| TDPA 위치 드리프트 보상(arXiv 1909.01603, 2002.02296) | 출처 부족(1회) | 관련 출처 없음 — https://searcharxiv.org/abs/2002.02296: 모델이 무관하다고 판정 / https://ieeexplore.ieee.org/document/6775454: 내려받기 실패·짧음 / https://mahilab.rice.edu/sites/default/files/publications/HS2014_PositionDrift_Chawda_Press.pdf: 내려받기 실패·짧음 | 2026-12-13 |
+| DDGI 다중 볼륨·무한 스크롤 | 초안 | research/drafts/graphics-xr/ddgi-multiple-volumes-infinite-scrolling.md | 2026-12-13 |
+| minimal k-perfect hashing | 중복 의심 | algorithms/consensus-recsplit | 2026-12-13 |
+| edge n-gram·search_as_you_type 한국어 자동완성 | 중복 의심 | ui-ux/korean-morphological-vs-ngram-indexing | 2026-12-13 |
 | 파동 변수 원격 조작 vs TDPA(원논문 Niemeyer·Slotine 미확보 — 보류 초안 research/drafts/robotics/wave-variable-teleoperation-HOLD.md) | 출처 부족(2회) | 관련 출처 없음 — https://www.sciencedirect.com/science/article/pii/S2405896319320816: 내려받기 실패·짧음 / https://koasas.kaist.ac.kr/handle/10203/279861: 내려받기 실패·짧음 / https://ieeexplore.ieee.org/document/383330: 내려받기 실패·짧음 | 2026-12-06 |
 | AllRAD2(AES 2018) | 출처 부족(2회) | 관련 출처 없음 — https://github.com/bluestyle97/awesome-3d-reconstruction-papers: 모델이 무관하다고 판정 / https://ieeexplore.ieee.org/document/9824478: 내려받기 실패·짧음 / https://dl.acm.org/doi/10.1145/3197511.3197541: 내려받기 실패·짧음 | 2026-12-06 |
 | JAWS 키와 가상 커서 | 초안 | research/drafts/ui-ux/jaws-keyboard-commands-and-virtual-cursor.md | 2026-12-06 |
 | 클라우드 VM 유지보수 이벤트와 시계(ClockBound·PTP) | 초안 | research/drafts/distributed-systems/clockbound-vm-maintenance-sync.md | 2026-12-06 |
-| Grant Management | 출처 부족(1회) | 검증된 사실 0개 (최소 4) | 2026-12-06 |
-| PG18 가상 생성 열 | 출처 부족(1회) | 근거 검증을 통과한 문단 없음 | 2026-12-06 |
 | Store Liveness TLA+ | 초안 | research/drafts/distributed-systems/store-liveness-tla-plus.md | 2026-11-29 |
 | OpenID Federation 과 Audience Injection | 초안 | research/drafts/security/openid-federation-audience-injection.md | 2026-11-29 |
 | 변경 시 연결 변동이 작은 서브세팅(rendezvous 등) | 초안 | research/drafts/performance/consistent-hashing-and-rendezvous-hashing.md | 2026-11-29 |

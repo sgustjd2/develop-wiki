@@ -404,32 +404,63 @@
     "file": "research/drafts/distributed-systems/clockbound-vm-maintenance-sync.md"
   },
   "Grant Management": {
-    "status": "insufficient",
-    "date": "2026-12-06",
+    "status": "drafted",
+    "date": "2026-12-13",
     "areas": [
       "security"
     ],
-    "attempts": 1,
-    "reason": "검증된 사실 0개 (최소 4)",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Capability-based_security"
-    ]
+    "file": "research/drafts/security/grant-management.md"
   },
   "PG18 가상 생성 열": {
     "status": "insufficient",
-    "date": "2026-12-06",
+    "date": "2026-12-13",
     "areas": [
       "data-modeling",
       "performance"
     ],
-    "attempts": 1,
+    "attempts": 2,
     "reason": "근거 검증을 통과한 문단 없음",
     "sources": [
-      "https://www.postgresql.org/docs/release/18.0/",
-      "https://armordb.org/blog/postgresql-18-virtual-generated-columns",
-      "https://postgresgui.com/blog/postgresql-generated-columns",
-      "https://www.postgresql.org/docs/current/ddl-generated-columns.html",
-      "https://easyspawn.com/blog/postgres-generated-columns"
+      "https://neon.com/postgresql/18/virtual-generated-columns",
+      "https://www.postgresql.org/docs/18/ddl-generated-columns.html",
+      "https://www.postgresql.org/docs/18/release-18.html",
+      "https://gethired.dev/blog/postgresql-18-virtual-generated-columns/",
+      "https://hashrocket.com/blog/posts/postgresql-18-virtual-generated-columns"
     ]
+  },
+  "TDPA 위치 드리프트 보상(arXiv 1909.01603, 2002.02296)": {
+    "status": "insufficient",
+    "date": "2026-12-13",
+    "areas": [
+      "robotics"
+    ],
+    "attempts": 1,
+    "reason": "관련 출처 없음 — https://searcharxiv.org/abs/2002.02296: 모델이 무관하다고 판정 / https://ieeexplore.ieee.org/document/6775454: 내려받기 실패·짧음 / https://mahilab.rice.edu/sites/default/files/publications/HS2014_PositionDrift_Chawda_Press.pdf: 내려받기 실패·짧음",
+    "sources": []
+  },
+  "DDGI 다중 볼륨·무한 스크롤": {
+    "status": "drafted",
+    "date": "2026-12-13",
+    "areas": [
+      "graphics-xr"
+    ],
+    "file": "research/drafts/graphics-xr/ddgi-multiple-volumes-infinite-scrolling.md"
+  },
+  "minimal k-perfect hashing": {
+    "status": "duplicate",
+    "date": "2026-12-13",
+    "areas": [
+      "distributed-systems",
+      "algorithms"
+    ],
+    "duplicateOf": "algorithms/consensus-recsplit"
+  },
+  "edge n-gram·search_as_you_type 한국어 자동완성": {
+    "status": "duplicate",
+    "date": "2026-12-13",
+    "areas": [
+      "ui-ux"
+    ],
+    "duplicateOf": "ui-ux/korean-morphological-vs-ngram-indexing"
   }
 }

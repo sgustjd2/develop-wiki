@@ -113,3 +113,7 @@
 | microsoft/moge-3-vitl | models/분류 미정 | https://huggingface.co/microsoft/moge-3-vitl · 2026-12-11 · license=cc-by-nc-sa-4.0 · params=? · ♥1 ↓0 (Hermes 후보, 검증 전) | 2026-12-12 |
 | microsoft/moge-2-vits-normal | models/분류 미정 | https://huggingface.co/microsoft/moge-2-vits-normal · 2026-12-11 · license=cc-by-nc-sa-4.0 · params=? · ♥0 ↓0 (Hermes 후보, 검증 전) | 2026-12-12 |
 | microsoft/moge-2-vitl-normal | models/분류 미정 | https://huggingface.co/microsoft/moge-2-vitl-normal · 2026-12-11 · license=cc-by-nc-sa-4.0 · params=? · ♥0 ↓0 (Hermes 후보, 검증 전) | 2026-12-12 |
+| CohereLabs/North-Mini-Code-1.0-dspark | models/분류 미정 | https://huggingface.co/CohereLabs/North-Mini-Code-1.0-dspark · 2026-12-10 · license=apache-2.0 · params=0.4B · ♥1 ↓29 (Hermes 후보, 검증 전) | 2026-12-13 |
+| nvidia/NV-KERMT-70M-v2-1 | models/분류 미정 | https://huggingface.co/nvidia/NV-KERMT-70M-v2-1 · 2026-12-11 · license=other · params=? · ♥1 ↓0 (Hermes 후보, 검증 전) | 2026-12-13 |
+| https://github.com/anshpay/simbox | resources/Python | ★2778 · license=MIT · Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators (Hermes 후보, 검증 전) | 2026-12-13 |
+| https://github.com/komako-workshop/stringers | resources/Python | ★1013 · license=MIT · The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo mot (Hermes 후보, 검증 전) | 2026-12-13 |

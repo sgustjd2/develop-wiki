@@ -3,7 +3,7 @@ name: nginx
 url: https://nginx.org
 docs: https://nginx.org/en/docs/
 repo: https://github.com/nginx/nginx
-stars: 34466
+stars: 34478
 domain: backend
 category: infra-devops
 description: 이벤트 기반 웹 서버이자 리버스 프록시·로드밸런서. 정적 파일 서빙, TLS 종료, 앱 서버 앞단 프록시에 쓴다. 자동 HTTPS 가 필요하면 Caddy 가 대안이다.
@@ -12,7 +12,7 @@ tags: [web-server, reverse-proxy, load-balancer, tls, caddy]
 languages: []
 koreanDocs: false
 addedAt: 2026-11-18
-verifiedAt: 2026-11-18
+verifiedAt: 2026-12-13
 ---
 
 ## 개요

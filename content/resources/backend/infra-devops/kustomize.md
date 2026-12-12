@@ -12,7 +12,7 @@ tags: [kubernetes, manifests, overlay, patch, gitops, kubectl]
 languages: []
 koreanDocs: false
 addedAt: 2026-11-18
-verifiedAt: 2026-11-18
+verifiedAt: 2026-12-13
 ---
 
 ## 개요

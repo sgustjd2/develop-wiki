@@ -2,7 +2,7 @@
 name: Rocket
 url: https://rocket.rs
 repo: https://github.com/rwf2/Rocket
-stars: 25835
+stars: 25838
 docs: https://rocket.rs/guide/v0.5/
 domain: backend
 category: web-framework

@@ -2,7 +2,7 @@
 name: Lit
 url: https://lit.dev
 repo: https://github.com/lit/lit
-stars: 21929
+stars: 21933
 docs: https://lit.dev/docs/
 domain: frontend
 category: framework

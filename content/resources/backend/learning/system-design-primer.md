@@ -3,7 +3,7 @@ name: The System Design Primer
 url: https://github.com/donnemartin/system-design-primer
 docs: https://github.com/donnemartin/system-design-primer#index-of-system-design-topics
 repo: https://github.com/donnemartin/system-design-primer
-stars: 380294
+stars: 380410
 domain: backend
 category: learning
 description: 대규모 시스템 설계의 기본 주제(확장성, CAP, 캐시, 로드 밸런서, DB 복제·샤딩)와 면접 예제 풀이를 모은 GitHub 학습 자료. 시스템 설계 입문과 면접 준비에 쓴다.
@@ -12,7 +12,7 @@ tags: [system-design, scalability, interview, distributed-systems]
 languages: []
 koreanDocs: false
 addedAt: 2026-11-18
-verifiedAt: 2026-11-18
+verifiedAt: 2026-12-15
 ---
 
 ## 개요

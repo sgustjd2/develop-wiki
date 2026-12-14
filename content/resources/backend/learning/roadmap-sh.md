@@ -3,7 +3,7 @@ name: roadmap.sh
 url: https://roadmap.sh
 docs: https://roadmap.sh/backend
 repo: https://github.com/nilbuild/developer-roadmap
-stars: 373789
+stars: 373830
 domain: backend
 category: learning
 description: 백엔드·DevOps·시스템 설계 등 직군·기술별 학습 순서를 인터랙티브 로드맵으로 보여 주는 사이트. 무엇을 어떤 순서로 배울지 정하고 진도를 표시할 때 쓴다.
@@ -12,7 +12,7 @@ tags: [roadmap, backend, devops, system-design, career]
 languages: []
 koreanDocs: false
 addedAt: 2026-11-18
-verifiedAt: 2026-11-18
+verifiedAt: 2026-12-15
 ---
 
 ## 개요

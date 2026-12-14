@@ -117,3 +117,5 @@
 | nvidia/NV-KERMT-70M-v2-1 | models/분류 미정 | https://huggingface.co/nvidia/NV-KERMT-70M-v2-1 · 2026-12-11 · license=other · params=? · ♥1 ↓0 (Hermes 후보, 검증 전) | 2026-12-13 |
 | https://github.com/anshpay/simbox | resources/Python | ★2778 · license=MIT · Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators (Hermes 후보, 검증 전) | 2026-12-13 |
 | https://github.com/komako-workshop/stringers | resources/Python | ★1013 · license=MIT · The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo mot (Hermes 후보, 검증 전) | 2026-12-13 |
+| deepseek-ai/DeepSeek-V4.1-Flash-1214 | models/text-llm 또는 vlm | https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214 · 2026-12-12 · license=mit · params=763.2B · ♥1601 ↓0 (Hermes 후보, 검증 전) | 2026-12-15 |
+| https://github.com/nvdriver/nvdriver | resources/Rust | ★8705 · license=MIT · Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 C (Hermes 후보, 검증 전) | 2026-12-15 |

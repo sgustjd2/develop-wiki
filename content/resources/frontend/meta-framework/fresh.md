@@ -2,7 +2,7 @@
 name: Fresh
 url: https://usefresh.dev
 repo: https://github.com/freshframework/fresh
-stars: 13770
+stars: 13769
 docs: https://usefresh.dev/docs/introduction
 domain: frontend
 category: meta-framework

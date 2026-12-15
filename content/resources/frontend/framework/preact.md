@@ -2,7 +2,7 @@
 name: Preact
 url: https://preactjs.com
 repo: https://github.com/preactjs/preact
-stars: 39051
+stars: 39049
 docs: https://preactjs.com/guide/v11/getting-started
 domain: frontend
 category: framework

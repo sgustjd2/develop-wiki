@@ -119,3 +119,7 @@
 | https://github.com/komako-workshop/stringers | resources/Python | ★1013 · license=MIT · The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo mot (Hermes 후보, 검증 전) | 2026-12-13 |
 | deepseek-ai/DeepSeek-V4.1-Flash-1214 | models/text-llm 또는 vlm | https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214 · 2026-12-12 · license=mit · params=763.2B · ♥1601 ↓0 (Hermes 후보, 검증 전) | 2026-12-15 |
 | https://github.com/nvdriver/nvdriver | resources/Rust | ★8705 · license=MIT · Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 C (Hermes 후보, 검증 전) | 2026-12-15 |
+| tencent/LIVoice-Simul-4B | models/분류 미정 | https://huggingface.co/tencent/LIVoice-Simul-4B · 2026-12-14 · license=apache-2.0 · params=6.3B · ♥3 ↓0 (Hermes 후보, 검증 전) | 2026-12-16 |
+| jinaai/jina-decision-v1 | models/classifier/guard/reward | https://huggingface.co/jinaai/jina-decision-v1 · 2026-12-08 · license=cc-by-nc-4.0 · params=25.8B · ♥1 ↓13 (Hermes 후보, 검증 전) | 2026-12-16 |
+| nvidia/scenefields | models/분류 미정 | https://huggingface.co/nvidia/scenefields · 2026-12-12 · license=other · params=? · ♥0 ↓0 (Hermes 후보, 검증 전) | 2026-12-16 |
+| https://github.com/walidboulanouar/freefall | resources/Python | ★4722 · license=MIT · The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th (Hermes 후보, 검증 전) | 2026-12-16 |

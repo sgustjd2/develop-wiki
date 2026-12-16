@@ -12,7 +12,7 @@ tags: [tracing, traceql, opentelemetry, grafana, object-storage, lgtm]
 languages: []
 koreanDocs: false
 addedAt: 2026-11-18
-verifiedAt: 2026-11-18
+verifiedAt: 2026-12-17
 ---
 
 ## 개요

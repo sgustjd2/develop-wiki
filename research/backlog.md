@@ -123,3 +123,7 @@
 | jinaai/jina-decision-v1 | models/classifier/guard/reward | https://huggingface.co/jinaai/jina-decision-v1 · 2026-12-08 · license=cc-by-nc-4.0 · params=25.8B · ♥1 ↓13 (Hermes 후보, 검증 전) | 2026-12-16 |
 | nvidia/scenefields | models/분류 미정 | https://huggingface.co/nvidia/scenefields · 2026-12-12 · license=other · params=? · ♥0 ↓0 (Hermes 후보, 검증 전) | 2026-12-16 |
 | https://github.com/walidboulanouar/freefall | resources/Python | ★4722 · license=MIT · The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS th (Hermes 후보, 검증 전) | 2026-12-16 |
+| allenai/molmoweb2_2B | models/text-llm 또는 vlm | https://huggingface.co/allenai/molmoweb2_2B · 2026-12-12 · license=apache-2.0 · params=2.2B · ♥3 ↓1 (Hermes 후보, 검증 전) | 2026-12-17 |
+| allenai/molmoweb2_2B_stage2 | models/text-llm 또는 vlm | https://huggingface.co/allenai/molmoweb2_2B_stage2 · 2026-12-12 · license=apache-2.0 · params=2.7B · ♥0 ↓0 (Hermes 후보, 검증 전) | 2026-12-17 |
+| allenai/molmoweb2_2B_stage1 | models/text-llm 또는 vlm | https://huggingface.co/allenai/molmoweb2_2B_stage1 · 2026-12-12 · license=apache-2.0 · params=2.7B · ♥0 ↓0 (Hermes 후보, 검증 전) | 2026-12-17 |
+| lerobot/ora | models/vla (로보틱스 정책 모델; modalities.output 에 action) | https://huggingface.co/lerobot/ora · 2026-12-16 · license=apache-2.0 · params=9.5B · ♥0 ↓0 (Hermes 후보, 검증 전) | 2026-12-17 |

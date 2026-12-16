@@ -3,7 +3,7 @@ name: Grafana Mimir
 url: https://grafana.com/oss/mimir/
 docs: https://grafana.com/docs/mimir/latest/
 repo: https://github.com/grafana/mimir
-stars: 5313
+stars: 5315
 domain: backend
 category: observability
 description: Prometheus 메트릭을 수평 확장·멀티테넌트로 장기 저장하는 시계열 데이터베이스. 여러 Prometheus 를 remote write 로 모아 PromQL 로 조회할 때 쓴다. AGPLv3.
@@ -12,7 +12,7 @@ tags: [metrics, prometheus, promql, long-term-storage, multi-tenant, lgtm]
 languages: []
 koreanDocs: false
 addedAt: 2026-11-18
-verifiedAt: 2026-11-18
+verifiedAt: 2026-12-17
 ---
 
 ## 개요

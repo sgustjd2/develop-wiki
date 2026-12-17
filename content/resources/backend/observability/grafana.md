@@ -3,7 +3,7 @@ name: Grafana
 url: https://grafana.com/oss/grafana/
 docs: https://grafana.com/docs/grafana/latest/
 repo: https://github.com/grafana/grafana
-stars: 78568
+stars: 78589
 domain: backend
 category: observability
 description: Prometheus·Loki·Tempo·SQL DB 등 여러 데이터 소스를 연결해 대시보드와 알림을 만드는 시각화 플랫폼. AGPLv3 오픈소스이며 매니지드 Grafana Cloud 도 있다.
@@ -12,7 +12,7 @@ tags: [dashboard, visualization, alerting, metrics, logs, traces]
 languages: []
 koreanDocs: false
 addedAt: 2026-11-18
-verifiedAt: 2026-11-18
+verifiedAt: 2026-12-18
 ---
 
 ## 개요

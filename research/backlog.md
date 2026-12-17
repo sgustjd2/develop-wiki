@@ -127,3 +127,8 @@
 | allenai/molmoweb2_2B_stage2 | models/text-llm 또는 vlm | https://huggingface.co/allenai/molmoweb2_2B_stage2 · 2026-12-12 · license=apache-2.0 · params=2.7B · ♥0 ↓0 (Hermes 후보, 검증 전) | 2026-12-17 |
 | allenai/molmoweb2_2B_stage1 | models/text-llm 또는 vlm | https://huggingface.co/allenai/molmoweb2_2B_stage1 · 2026-12-12 · license=apache-2.0 · params=2.7B · ♥0 ↓0 (Hermes 후보, 검증 전) | 2026-12-17 |
 | lerobot/ora | models/vla (로보틱스 정책 모델; modalities.output 에 action) | https://huggingface.co/lerobot/ora · 2026-12-16 · license=apache-2.0 · params=9.5B · ♥0 ↓0 (Hermes 후보, 검증 전) | 2026-12-17 |
+| mistralai/NemoChonk-Nano-95B-A7B-Preview | models/분류 미정 | https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview · 2026-12-16 · license=other · params=? · ♥319 ↓0 (Hermes 후보, 검증 전) | 2026-12-18 |
+| mistralai/NemoChonk-Flash-422B-A24B-Preview | models/분류 미정 | https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview · 2026-12-16 · license=other · params=? · ♥136 ↓0 (Hermes 후보, 검증 전) | 2026-12-18 |
+| google/gmr-v4 | models/분류 미정 | https://huggingface.co/google/gmr-v4 · 2026-12-16 · license=apache-2.0 · params=? · ♥32 ↓0 (Hermes 후보, 검증 전) | 2026-12-18 |
+| google/glr-v4 | models/분류 미정 | https://huggingface.co/google/glr-v4 · 2026-12-16 · license=apache-2.0 · params=? · ♥19 ↓0 (Hermes 후보, 검증 전) | 2026-12-18 |
+| google/gnm-v4 | models/분류 미정 | https://huggingface.co/google/gnm-v4 · 2026-12-15 · license=apache-2.0 · params=? · ♥13 ↓0 (Hermes 후보, 검증 전) | 2026-12-18 |

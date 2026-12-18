@@ -132,3 +132,9 @@
 | google/gmr-v4 | models/분류 미정 | https://huggingface.co/google/gmr-v4 · 2026-12-16 · license=apache-2.0 · params=? · ♥32 ↓0 (Hermes 후보, 검증 전) | 2026-12-18 |
 | google/glr-v4 | models/분류 미정 | https://huggingface.co/google/glr-v4 · 2026-12-16 · license=apache-2.0 · params=? · ♥19 ↓0 (Hermes 후보, 검증 전) | 2026-12-18 |
 | google/gnm-v4 | models/분류 미정 | https://huggingface.co/google/gnm-v4 · 2026-12-15 · license=apache-2.0 · params=? · ♥13 ↓0 (Hermes 후보, 검증 전) | 2026-12-18 |
+| google/gnm-expression-mapper-v4 | models/분류 미정 | https://huggingface.co/google/gnm-expression-mapper-v4 · 2026-12-16 · license=apache-2.0 · params=? · ♥7 ↓290 (Hermes 후보, 검증 전) | 2026-12-19 |
+| ibm-granite/granite-switch-4.2-preview | models/language(text/code/reasoning) | https://huggingface.co/ibm-granite/granite-switch-4.2-preview · 2026-12-14 · license=apache-2.0 · params=9.6B · ♥3 ↓144 (Hermes 후보, 검증 전) | 2026-12-19 |
+| BAAI/Tac-vla | models/분류 미정 | https://huggingface.co/BAAI/Tac-vla · 2026-12-17 · license=? · params=? · ♥4 ↓39 (Hermes 후보, 검증 전) | 2026-12-19 |
+| BAAI/Innata-0-Hand | models/분류 미정 | https://huggingface.co/BAAI/Innata-0-Hand · 2026-12-18 · license=? · params=2.7B · ♥3 ↓0 (Hermes 후보, 검증 전) | 2026-12-19 |
+| allenai/SamudrACE2-CM4 | models/분류 미정 | https://huggingface.co/allenai/SamudrACE2-CM4 · 2026-12-16 · license=apache-2.0 · params=? · ♥0 ↓47 (Hermes 후보, 검증 전) | 2026-12-19 |
+| https://github.com/danielwh2/ply2d | resources/TypeScript | ★2780 · license=MIT · ply2d: zero-WebGL 2.5D pixel-art engine (6.9 KiB gzip), model importers, React components, engine ad (Hermes 후보, 검증 전) | 2026-12-19 |

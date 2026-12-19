@@ -5,9 +5,14 @@
 
 | 주제 | 상태 | 파일·사유 | 날짜 |
 | --- | --- | --- | --- |
+| TDPA 위치 드리프트 보상(arXiv 1909.01603, 2002.02296) | 출처 부족(2회) | 관련 출처 없음 — https://jp.ibbac.eu.org/papers/2002.02296v1: 내려받기 실패·짧음 / https://ieeexplore.ieee.org/document/6775454: 내려받기 실패·짧음 / https://mahilab.rice.edu/sites/default/files/publications/HS2014_PositionDrift_Chawda_Press.pdf: 내려받기 실패·짧음 | 2026-12-20 |
+| Metal rasterization rate map | 출처 부족(1회) | 관련 출처 없음 — https://developer.apple.com/documentation/metal/mtl_rasterization_rate_map: 내려받기 실패·짧음 / https://en.wikipedia.org/wiki/Rendering_(computer_graphics): 필수 용어 없음: Tile-based deferred rendering, Variable Rate Shading (VRS), Rasterization rate control / https://en.wikipedia.org/wiki/Glossary_of_computer_graphics: 필수 용어 없음: Tile-based deferred rendering, Variable Rate Shading (VRS), Rasterization rate control | 2026-12-20 |
+| Play App Signing 과 앱 출처 | 초안 | research/drafts/security/play-app-signing-and-app-integrity.md | 2026-12-20 |
+| CREATE INDEX CONCURRENTLY 실패·INVALID 인덱스 | 초안 | research/drafts/performance/create-index-concurrently-failure-invalid-index.md | 2026-12-20 |
+| 판정자 간 일치도(Cohen·Fleiss kappa) | 초안 | research/drafts/ui-ux/cohen-fleiss-kappa.md | 2026-12-20 |
+| 이원·반복측정 ANOVA | 중복 의심 | data-analytics/t-test-anova-f-test | 2026-12-20 |
 | Grant Management | 초안 | research/drafts/security/grant-management.md | 2026-12-13 |
 | PG18 가상 생성 열 | 출처 부족(2회) | 근거 검증을 통과한 문단 없음 | 2026-12-13 |
-| TDPA 위치 드리프트 보상(arXiv 1909.01603, 2002.02296) | 출처 부족(1회) | 관련 출처 없음 — https://searcharxiv.org/abs/2002.02296: 모델이 무관하다고 판정 / https://ieeexplore.ieee.org/document/6775454: 내려받기 실패·짧음 / https://mahilab.rice.edu/sites/default/files/publications/HS2014_PositionDrift_Chawda_Press.pdf: 내려받기 실패·짧음 | 2026-12-13 |
 | DDGI 다중 볼륨·무한 스크롤 | 초안 | research/drafts/graphics-xr/ddgi-multiple-volumes-infinite-scrolling.md | 2026-12-13 |
 | minimal k-perfect hashing | 중복 의심 | algorithms/consensus-recsplit | 2026-12-13 |
 | edge n-gram·search_as_you_type 한국어 자동완성 | 중복 의심 | ui-ux/korean-morphological-vs-ngram-indexing | 2026-12-13 |

@@ -2,7 +2,7 @@
 name: Drizzle ORM
 url: https://orm.drizzle.team
 repo: https://github.com/drizzle-team/drizzle-orm
-stars: 36584
+stars: 36598
 docs: https://orm.drizzle.team/docs/overview
 domain: backend
 category: orm-query
@@ -11,7 +11,7 @@ pricing: oss
 tags: [typescript, sql]
 languages: [typescript]
 addedAt: 2026-11-18
-verifiedAt: 2026-11-18
+verifiedAt: 2026-12-20
 ---
 
 ## 개요

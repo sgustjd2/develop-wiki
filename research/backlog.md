@@ -138,3 +138,5 @@
 | BAAI/Innata-0-Hand | models/분류 미정 | https://huggingface.co/BAAI/Innata-0-Hand · 2026-12-18 · license=? · params=2.7B · ♥3 ↓0 (Hermes 후보, 검증 전) | 2026-12-19 |
 | allenai/SamudrACE2-CM4 | models/분류 미정 | https://huggingface.co/allenai/SamudrACE2-CM4 · 2026-12-16 · license=apache-2.0 · params=? · ♥0 ↓47 (Hermes 후보, 검증 전) | 2026-12-19 |
 | https://github.com/danielwh2/ply2d | resources/TypeScript | ★2780 · license=MIT · ply2d: zero-WebGL 2.5D pixel-art engine (6.9 KiB gzip), model importers, React components, engine ad (Hermes 후보, 검증 전) | 2026-12-19 |
+| nvidia/Nemotron-Labs-Cascade-3-30B-A3B | models/language(text/code/reasoning) | https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B · 2026-12-18 · license=other · params=31.6B · ♥205 ↓1392 (Hermes 후보, 검증 전) | 2026-12-20 |
+| nvidia/DenseReward | models/분류 미정 | https://huggingface.co/nvidia/DenseReward · 2026-12-08 · license=? · params=? · ♥2 ↓0 (Hermes 후보, 검증 전) | 2026-12-20 |

@@ -12,7 +12,7 @@ tags: [metrics, time-series, prometheus, metricsql, monitoring, remote-write]
 languages: []
 koreanDocs: false
 addedAt: 2026-11-19
-verifiedAt: 2026-11-18
+verifiedAt: 2026-12-20
 ---
 
 ## 개요

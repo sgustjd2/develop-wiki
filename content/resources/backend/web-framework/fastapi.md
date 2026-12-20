@@ -2,7 +2,7 @@
 name: FastAPI
 url: https://fastapi.tiangolo.com
 repo: https://github.com/fastapi/fastapi
-stars: 105553
+stars: 105589
 docs: https://fastapi.tiangolo.com/tutorial/
 domain: backend
 category: web-framework

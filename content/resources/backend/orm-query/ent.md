@@ -12,7 +12,7 @@ tags: [go, orm, codegen, graph, schema-as-code]
 languages: [go]
 koreanDocs: false
 addedAt: 2026-11-18
-verifiedAt: 2026-11-18
+verifiedAt: 2026-12-21
 ---
 
 ## 개요

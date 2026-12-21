@@ -2,7 +2,7 @@
 name: Svelte
 url: https://svelte.dev
 repo: https://github.com/sveltejs/svelte
-stars: 90285
+stars: 90308
 docs: https://svelte.dev/docs/svelte/overview
 domain: frontend
 category: framework

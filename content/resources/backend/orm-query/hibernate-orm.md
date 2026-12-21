@@ -12,7 +12,7 @@ tags: [java, kotlin, jpa, orm, spring-data]
 languages: [java, kotlin]
 koreanDocs: false
 addedAt: 2026-11-18
-verifiedAt: 2026-11-18
+verifiedAt: 2026-12-22
 ---
 
 ## 개요

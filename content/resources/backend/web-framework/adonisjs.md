@@ -2,7 +2,7 @@
 name: AdonisJS
 url: https://adonisjs.com
 repo: https://github.com/adonisjs/core
-stars: 19210
+stars: 19213
 docs: https://docs.adonisjs.com
 domain: backend
 category: web-framework

@@ -142,3 +142,6 @@
 | nvidia/DenseReward | models/분류 미정 | https://huggingface.co/nvidia/DenseReward · 2026-12-08 · license=? · params=? · ♥2 ↓0 (Hermes 후보, 검증 전) | 2026-12-20 |
 | https://github.com/PopostAI/popost | resources/TypeScript | ★7981 · license=NOASSERTION · Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, (Hermes 후보, 검증 전) | 2026-12-22 |
 | nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 | models/language(text/code/reasoning) | https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 · 2026-12-20 · license=other · params=4.1B · ♥7 ↓2 (Hermes 후보, 검증 전) | 2026-12-23 |
+| tencent/Hy4.1-flash | models/text-llm 또는 vlm | https://huggingface.co/tencent/Hy4.1-flash · 2026-12-22 · license=other · params=220.3B · ♥248 ↓167 (Hermes 후보, 검증 전) | 2026-12-25 |
+| https://github.com/future-agi/omega | resources/TypeScript | ★4501 · license=Apache-2.0 · Next-generation open-source framework for long-running, self-improving autonomous AI agents and agen (Hermes 후보, 검증 전) | 2026-12-25 |
+| https://github.com/pepedd864/open-remote | resources/Dart | ★1076 · license=GPL-3.0 · OpenRemote · 开源跨平台远程桌面，支持局域网免账号直连和自托管。 / Cross-platform, open-source remote desktop with account-fre (Hermes 후보, 검증 전) | 2026-12-25 |

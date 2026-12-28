@@ -3,7 +3,7 @@ name: GraalVM
 url: https://www.graalvm.org
 docs: https://www.graalvm.org/latest/docs/
 repo: https://github.com/oracle/graal
-stars: 21780
+stars: 21783
 domain: backend
 category: runtime-language
 description: Native Image 로 Java 앱을 AOT 컴파일해 빠르게 시작하는 네이티브 실행 파일을 만드는 JDK. 서버리스·컨테이너에서 JVM 시작 시간과 메모리를 줄일 때 쓴다.
@@ -12,7 +12,7 @@ tags: [java, jvm, native-image, aot, polyglot]
 languages: [java, kotlin]
 koreanDocs: false
 addedAt: 2026-11-18
-verifiedAt: 2026-11-18
+verifiedAt: 2026-12-29
 ---
 
 ## 개요

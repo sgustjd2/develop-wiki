@@ -2,7 +2,7 @@
 name: Loco
 url: https://loco.rs
 repo: https://github.com/loco-rs/loco
-stars: 9825
+stars: 9838
 docs: https://loco.rs/docs/
 domain: backend
 category: web-framework

@@ -2,7 +2,7 @@
 name: React
 url: https://react.dev
 repo: https://github.com/react/react
-stars: 251527
+stars: 251678
 docs: https://react.dev/learn
 domain: frontend
 category: framework

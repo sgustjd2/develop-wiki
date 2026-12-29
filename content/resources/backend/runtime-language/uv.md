@@ -3,7 +3,7 @@ name: uv
 url: https://docs.astral.sh/uv/
 docs: https://docs.astral.sh/uv/
 repo: https://github.com/astral-sh/uv
-stars: 93995
+stars: 94036
 domain: backend
 category: runtime-language
 description: Rust 로 만든 Python 패키지·프로젝트 관리자. pip, venv, pip-tools, pyenv, pipx 역할을 하나로 합쳐 Python 버전 설치부터 의존성 잠금까지 처리한다.
@@ -12,7 +12,7 @@ tags: [python, package-manager, virtualenv, lockfile]
 languages: [python]
 koreanDocs: false
 addedAt: 2026-11-18
-verifiedAt: 2026-11-18
+verifiedAt: 2026-12-30
 ---
 
 ## 개요

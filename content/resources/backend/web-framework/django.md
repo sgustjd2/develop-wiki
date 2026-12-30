@@ -2,7 +2,7 @@
 name: Django
 url: https://www.djangoproject.com
 repo: https://github.com/django/django
-stars: 90421
+stars: 90452
 docs: https://docs.djangoproject.com/en/6.1/
 domain: backend
 category: web-framework
@@ -12,7 +12,7 @@ tags: [fullstack, orm, admin, mvc]
 languages: [python]
 koreanDocs: true
 addedAt: 2026-11-18
-verifiedAt: 2026-11-18
+verifiedAt: 2026-12-31
 ---
 
 ## 개요

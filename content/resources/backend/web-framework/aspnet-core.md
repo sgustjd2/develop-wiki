@@ -2,7 +2,7 @@
 name: ASP.NET Core
 url: https://dotnet.microsoft.com/apps/aspnet
 repo: https://github.com/dotnet/aspnetcore
-stars: 38612
+stars: 38607
 docs: https://learn.microsoft.com/aspnet/core/
 domain: backend
 category: web-framework
@@ -12,7 +12,7 @@ tags: [dotnet, minimal-api, mvc]
 languages: [csharp]
 koreanDocs: true
 addedAt: 2026-11-18
-verifiedAt: 2026-11-18
+verifiedAt: 2026-12-31
 ---
 
 ## 개요

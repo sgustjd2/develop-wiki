@@ -2,7 +2,7 @@
 name: Angular
 url: https://angular.dev
 repo: https://github.com/angular/angular
-stars: 101648
+stars: 101647
 docs: https://angular.dev/overview
 domain: frontend
 category: framework

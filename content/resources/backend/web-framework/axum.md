@@ -2,7 +2,7 @@
 name: Axum
 url: https://docs.rs/axum
 repo: https://github.com/tokio-rs/axum
-stars: 28375
+stars: 28386
 docs: https://docs.rs/axum/latest/axum/
 domain: backend
 category: web-framework
@@ -12,7 +12,7 @@ tags: [tokio, tower, async]
 languages: [rust]
 koreanDocs: false
 addedAt: 2026-11-18
-verifiedAt: 2026-11-18
+verifiedAt: 2026-12-31
 ---
 
 ## 개요

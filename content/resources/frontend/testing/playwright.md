@@ -2,7 +2,7 @@
 name: Playwright
 url: https://playwright.dev
 repo: https://github.com/microsoft/playwright
-stars: 103907
+stars: 104040
 docs: https://playwright.dev/docs/intro
 domain: frontend
 category: testing

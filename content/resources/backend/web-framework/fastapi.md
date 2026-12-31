@@ -2,7 +2,7 @@
 name: FastAPI
 url: https://fastapi.tiangolo.com
 repo: https://github.com/fastapi/fastapi
-stars: 105939
+stars: 105981
 docs: https://fastapi.tiangolo.com/tutorial/
 domain: backend
 category: web-framework
@@ -12,7 +12,7 @@ tags: [asgi, openapi, pydantic, async]
 languages: [python]
 koreanDocs: true
 addedAt: 2026-11-18
-verifiedAt: 2026-11-18
+verifiedAt: 2027-01-01
 ---
 
 ## 개요

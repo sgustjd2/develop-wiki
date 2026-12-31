@@ -2,7 +2,7 @@
 name: Spring Boot
 url: https://spring.io/projects/spring-boot
 repo: https://github.com/spring-projects/spring-boot
-stars: 82168
+stars: 82171
 docs: https://docs.spring.io/spring-boot/index.html
 domain: backend
 category: web-framework

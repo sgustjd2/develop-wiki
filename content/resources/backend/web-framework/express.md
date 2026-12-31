@@ -2,7 +2,7 @@
 name: Express
 url: https://expressjs.com
 repo: https://github.com/expressjs/express
-stars: 69974
+stars: 69981
 docs: https://expressjs.com/en/5x/api.html
 domain: backend
 category: web-framework
@@ -12,7 +12,7 @@ tags: [nodejs, middleware, rest]
 languages: [typescript]
 koreanDocs: false
 addedAt: 2026-11-18
-verifiedAt: 2026-11-18
+verifiedAt: 2027-01-01
 ---
 
 ## 개요

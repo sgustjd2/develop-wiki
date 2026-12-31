@@ -151,3 +151,5 @@
 | https://github.com/Joker-x-dev/DeftHand | resources/Kotlin | ★1062 · license=GPL-3.0 · An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat wo (Hermes 후보, 검증 전) | 2026-12-31 |
 | https://github.com/corpdock-ai/corpdock | resources/TypeScript | ★1030 · license=NOASSERTION · CorpDock (企坞) — 面向中小企业的轻量开源企业级 AI Agent 工作台｜2C4G 单机 Docker 3分钟部署 · 飞书/钉钉/企微三端融合 · 多模型/Ollama · 79% K (Hermes 후보, 검증 전) | 2026-12-31 |
 | https://github.com/MassLab-SII/WorldAAKit | resources/Python | ★1026 · license=Apache-2.0 · WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generati (Hermes 후보, 검증 전) | 2026-12-31 |
+| https://github.com/DeadInternetStudios/wet-pixels | resources/Python | ★3580 · license=MIT · Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine,  (Hermes 후보, 검증 전) | 2027-01-01 |
+| https://github.com/wzc520pyfm/open-intelligent-ui | resources/TypeScript | ★2319 · license=MIT · Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN. (Hermes 후보, 검증 전) | 2027-01-01 |

@@ -2,7 +2,7 @@
 name: Laravel
 url: https://laravel.com
 repo: https://github.com/laravel/framework
-stars: 35435
+stars: 35436
 docs: https://laravel.com/framework/docs/13.x
 domain: backend
 category: web-framework

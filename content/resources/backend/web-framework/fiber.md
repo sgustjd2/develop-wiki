@@ -3,7 +3,7 @@ name: Fiber
 url: https://gofiber.io
 docs: https://docs.gofiber.io
 repo: https://github.com/gofiber/fiber
-stars: 41258
+stars: 41263
 domain: backend
 category: web-framework
 description: fasthttp 위에 Express 스타일 API를 얹은 Go 웹 프레임워크. 메모리 할당을 줄인 HTTP API 서버를 Express에 익숙한 방식으로 만들 때 쓴다.
@@ -12,7 +12,7 @@ tags: [fasthttp, express-style, rest, middleware]
 languages: [go]
 koreanDocs: false
 addedAt: 2026-11-18
-verifiedAt: 2026-11-18
+verifiedAt: 2027-01-02
 ---
 
 ## 개요

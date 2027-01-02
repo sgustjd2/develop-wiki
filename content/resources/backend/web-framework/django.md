@@ -2,7 +2,7 @@
 name: Django
 url: https://www.djangoproject.com
 repo: https://github.com/django/django
-stars: 90528
+stars: 90557
 docs: https://docs.djangoproject.com/en/6.1/
 domain: backend
 category: web-framework

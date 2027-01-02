@@ -2,7 +2,7 @@
 name: Solid
 url: https://www.solidjs.com
 repo: https://github.com/solidjs/solid
-stars: 37294
+stars: 37297
 docs: https://docs.solidjs.com
 domain: frontend
 category: framework

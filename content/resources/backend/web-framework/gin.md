@@ -2,7 +2,7 @@
 name: Gin
 url: https://gin-gonic.com
 repo: https://github.com/gin-gonic/gin
-stars: 89918
+stars: 89923
 docs: https://gin-gonic.com/en/docs/
 domain: backend
 category: web-framework
@@ -12,7 +12,7 @@ tags: [rest, middleware, router]
 languages: [go]
 koreanDocs: true
 addedAt: 2026-11-18
-verifiedAt: 2026-11-18
+verifiedAt: 2027-01-03
 ---
 
 ## 개요

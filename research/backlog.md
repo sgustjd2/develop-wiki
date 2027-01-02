@@ -153,3 +153,5 @@
 | https://github.com/MassLab-SII/WorldAAKit | resources/Python | ★1026 · license=Apache-2.0 · WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generati (Hermes 후보, 검증 전) | 2026-12-31 |
 | https://github.com/DeadInternetStudios/wet-pixels | resources/Python | ★3580 · license=MIT · Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine,  (Hermes 후보, 검증 전) | 2027-01-01 |
 | https://github.com/wzc520pyfm/open-intelligent-ui | resources/TypeScript | ★2319 · license=MIT · Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN. (Hermes 후보, 검증 전) | 2027-01-01 |
+| nvidia/gr00t2-robodojo | models/vla (로보틱스 정책 모델; modalities.output 에 action) | https://huggingface.co/nvidia/gr00t2-robodojo · 2027-01-02 · license=other · params=11.2B · ♥7 ↓0 (Hermes 후보, 검증 전) | 2027-01-03 |
+| https://github.com/sherwinvishesh/clara | resources/TypeScript | ★1805 · license=Apache-2.0 · Project management for software teams that work with coding agents. The board is Markdown in your re (Hermes 후보, 검증 전) | 2027-01-03 |

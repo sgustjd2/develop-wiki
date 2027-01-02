@@ -2,7 +2,7 @@
 name: Hono
 url: https://hono.dev
 repo: https://github.com/honojs/hono
-stars: 33780
+stars: 33789
 docs: https://hono.dev/docs/
 domain: backend
 category: web-framework
@@ -11,7 +11,7 @@ pricing: oss
 tags: [typescript, edge]
 languages: [typescript]
 addedAt: 2026-11-18
-verifiedAt: 2026-11-18
+verifiedAt: 2027-01-03
 ---
 
 ## 개요

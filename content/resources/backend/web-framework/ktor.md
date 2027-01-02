@@ -3,7 +3,7 @@ name: Ktor
 url: https://ktor.io
 docs: https://ktor.io/docs/welcome.html
 repo: https://github.com/ktorio/ktor
-stars: 14630
+stars: 14631
 domain: backend
 category: web-framework
 description: JetBrains가 만든 코루틴 기반 Kotlin 서버·클라이언트 프레임워크. 플러그인을 골라 설치하는 방식으로 가벼운 Kotlin HTTP API를 만들 때 쓴다.
@@ -12,7 +12,7 @@ tags: [coroutines, jetbrains, plugins, async]
 languages: [kotlin]
 koreanDocs: false
 addedAt: 2026-11-18
-verifiedAt: 2026-11-18
+verifiedAt: 2027-01-03
 ---
 
 ## 개요
